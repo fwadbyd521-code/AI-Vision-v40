@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AI Vision Terminal</string>
+    <string name="notif_channel_name">خدمة النافذة العائمة</string>
+</resources>
